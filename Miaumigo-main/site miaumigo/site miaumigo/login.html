@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1"> 
+    <title>Login - Miaumigo</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" type="text/css" href="style.css/style.css">
+</head>
+<body class="auth-body">
+
+    <div class="auth-wrapper">
+        <div class="auth-container">
+            <h1>Bem-vindo de volta!</h1>
+            <p>Entre para gerenciar suas adoções ou ajudar gatinhos.</p>
+            
+            <form class="auth-form" onsubmit="event.preventDefault();">
+                <label>E-mail</label>
+                <input type="email" placeholder="seu@email.com" required>
+                
+                <label>Senha</label>
+                <input type="password" placeholder="Sua senha" required>
+                
+                <button type="submit" class="btn-submit-auth">Entrar</button>
+            </form>
+
+            <div class="auth-links">
+                Não tem uma conta? <a href="cadastro.html">Cadastre-se</a>
+                <br>
+                <a href="index.html" style="color: var(--azul); font-size: 0.75rem; display: inline-block; margin-top: 8px;">← Voltar para a Home</a>
+            </div>
+        </div>
+    </div>
+
+    <footer class="auth-footer">
+        <p>© 2026 - Miaumigo - Trabalho Acadêmico</p>
+    </footer>
+</body>
+</html>
